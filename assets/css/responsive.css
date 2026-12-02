@@ -23,7 +23,7 @@
   .nav-cta { margin: 1rem 0 0; }
   .primary-nav .nav-cta a { justify-content: center; border-radius: var(--r-sm); border-bottom: 0; }
   .menu-btn { position: relative; z-index: calc(var(--z-drop) + 1); }
-  .nav-backdrop { position: fixed; inset: 0; background: rgba(0,14,44,.6); z-index: calc(var(--z-drop) - 1); opacity: 0; visibility: hidden; transition: .3s; }
+  .nav-backdrop { position: fixed; inset: 0; background: rgba(0,14,44,.6); z-index: calc(var(--z-header) - 1); opacity: 0; visibility: hidden; transition: .3s; }
   .nav-backdrop.is-open { opacity: 1; visibility: visible; }
   body.nav-lock { overflow: hidden; }
 
